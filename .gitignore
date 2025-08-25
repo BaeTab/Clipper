@@ -1,0 +1,81 @@
+# ===============================
+# BaeTab's Clipper - .gitignore
+# 목적: 불필요하거나 민감/임시 산출물을 Git 버전에 포함하지 않도록 제외
+# ===============================
+
+# 빌드 산출물
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+
+# Visual Studio / VSCode
+.vs/
+.vscode/
+*.code-workspace
+
+# 사용자별 / IDE 메타
+*.suo
+*.user
+*.userosscache
+*.userprefs
+*.csproj.user
+*.swp
+*.tmp
+*.bak
+*.orig
+
+# NuGet / 패키지 캐시
+packages/
+*.nupkg
+# (로컬 패키지 저장소를 추적하려면 위 항목 제거)
+
+# 테스트 결과 / 커버리지
+[TestResults]*/
+*.coverage
+*.coveragexml
+coverage*/
+
+# ReSharper / Rider
+_ReSharper*/
+*.DotSettings.user
+.idea/
+
+# 분석 도구
+*.sarif
+
+# 로그 / 진단
+*.log
+logs/
+
+# 운영체제 잡파일
+[Dd]esktop.ini
+[Tt]humbs.db
+*.DS_Store
+
+# Publish / 배포 출력
+publish/
+artifacts/
+
+# 임시 스크립트 / 도구
+scripts/local/*
+!scripts/local/README.md
+
+# SQLite / 로컬 데이터베이스 (앱 런타임 데이터)
+*.db
+*.db-shm
+*.db-wal
+
+# 앱 런타임 캡처(이미지 등) - 필요 시 개별 파일만 추적
+Clipper/images/
+
+# 백업 / 패치 잔여물
+*.patch
+*.rej
+
+# 기타
+*.lnk
+
+# -------------------------------
+# 필요 시 추적 예외 추가 (예: !Clipper/images/placeholder.png)
+# -------------------------------
