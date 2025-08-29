@@ -35,6 +35,10 @@
             </Setter>
         </Style>
     </Window.Resources>
+    <Window.InputBindings>
+        <!-- Global Ctrl+C binding -->
+        <KeyBinding Key="C" Modifiers="Control" Command="{Binding CopySelectedCommand}"/>
+    </Window.InputBindings>
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="32"/> <!-- Custom TitleBar -->
@@ -65,6 +69,10 @@
         <Border Grid.Row="2" Margin="8" Background="{StaticResource Brush.Surface}" CornerRadius="12" BorderBrush="{StaticResource Brush.Border}" BorderThickness="1">
             <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
                 <ListBox x:Name="ClipList" ItemsSource="{Binding Items}" SelectedItem="{Binding SelectedItem, Mode=TwoWay}" Background="Transparent" BorderThickness="0" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                    <!-- Added Ctrl+C shortcut -->
+                    <ListBox.InputBindings>
+                        <KeyBinding Key="C" Modifiers="Control" Command="{Binding CopySelectedCommand}"/>
+                    </ListBox.InputBindings>
                     <ListBox.ItemTemplate>
                         <DataTemplate>
                             <Border Margin="0 2" Padding="6" Background="{StaticResource Brush.SurfaceAlt}" CornerRadius="8">
